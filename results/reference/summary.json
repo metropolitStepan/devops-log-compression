@@ -1,0 +1,68 @@
+[
+  {
+    "profile": "repeated-id",
+    "level": 1,
+    "input_bytes": 9703743,
+    "archive_bytes": 822050,
+    "archive_pct_of_input": 8.471473327354197,
+    "compression_ms_median": 25.76225,
+    "compression_ms_q1": 25.561542,
+    "compression_ms_q3": 26.08175,
+    "decompression_ms_median": 6.141875
+  },
+  {
+    "profile": "repeated-id",
+    "level": 6,
+    "input_bytes": 9703743,
+    "archive_bytes": 633511,
+    "archive_pct_of_input": 6.528522035260003,
+    "compression_ms_median": 60.523958,
+    "compression_ms_q1": 60.094625,
+    "compression_ms_q3": 60.87225,
+    "decompression_ms_median": 5.371042
+  },
+  {
+    "profile": "repeated-id",
+    "level": 9,
+    "input_bytes": 9703743,
+    "archive_bytes": 569515,
+    "archive_pct_of_input": 5.869023942616782,
+    "compression_ms_median": 145.508542,
+    "compression_ms_q1": 144.107125,
+    "compression_ms_q3": 146.383542,
+    "decompression_ms_median": 5.312208
+  },
+  {
+    "profile": "unique-id",
+    "level": 1,
+    "input_bytes": 9703743,
+    "archive_bytes": 1865775,
+    "archive_pct_of_input": 19.2273744265486,
+    "compression_ms_median": 45.328125,
+    "compression_ms_q1": 45.067833,
+    "compression_ms_q3": 46.043708,
+    "decompression_ms_median": 8.40275
+  },
+  {
+    "profile": "unique-id",
+    "level": 6,
+    "input_bytes": 9703743,
+    "archive_bytes": 1589814,
+    "archive_pct_of_input": 16.383513042338404,
+    "compression_ms_median": 110.27575,
+    "compression_ms_q1": 109.852084,
+    "compression_ms_q3": 112.79925,
+    "decompression_ms_median": 8.576334
+  },
+  {
+    "profile": "unique-id",
+    "level": 9,
+    "input_bytes": 9703743,
+    "archive_bytes": 1517994,
+    "archive_pct_of_input": 15.64338626857698,
+    "compression_ms_median": 221.76575,
+    "compression_ms_q1": 220.418791,
+    "compression_ms_q3": 224.592792,
+    "decompression_ms_median": 8.545625
+  }
+]

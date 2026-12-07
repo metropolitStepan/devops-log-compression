@@ -1,0 +1,26 @@
+{
+  "recorded_at_utc": "2026-12-07T20:10:16+00:00",
+  "environment": {
+    "os": "Darwin",
+    "os_version": "26.6.2",
+    "architecture": "arm64",
+    "python": "3.15.2",
+    "zlib_runtime": "1.2.12"
+  },
+  "events_per_profile": 50000,
+  "repeats_per_level": 9,
+  "warmups_per_level": 1,
+  "seed": 20261207,
+  "datasets": [
+    {
+      "profile": "repeated-id",
+      "bytes": 9703743,
+      "sha256": "e0537df4b5688f017c0541b044d38b77dd9037e9841113d13d7c9735fbd0cbf2"
+    },
+    {
+      "profile": "unique-id",
+      "bytes": 9703743,
+      "sha256": "6a7a69eb58db64b2cf5ebe1077d1f9cd787279e55ede3c2ecdf3f9825632f993"
+    }
+  ]
+}
